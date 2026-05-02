@@ -183,7 +183,7 @@ Predicted Price: ₹75,00,000 (approx)
 
 ## 👨‍💻 Author
 
-Vaishnava Devi
+**Vaishnava Devi**
 
 ---
 
